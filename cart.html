@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Cart | MiniStore</title>
+
+  <!-- ICONS -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+  />
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="logo">
+      <i class="fa-solid fa-cart-shopping"></i>
+      <span>MiniStore</span>
+    </div>
+
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="orders.html">Orders</a>
+      <a href="cart.html">
+        Cart <span class="cart-badge" id="navCartCount">0</span>
+      </a>
+    </div>
+  </header>
+
+  <!-- CART PAGE -->
+  <main class="cart-page">
+
+    <h2>Your Cart</h2>
+
+    <div class="cart-layout">
+
+      <!-- LEFT: CART ITEMS -->
+      <div class="cart-items" id="cartItems">
+        <!-- JS will render cart items here -->
+      </div>
+
+      <!-- RIGHT: PRICE DETAILS -->
+      <div class="cart-summary">
+        <h3>Price Details</h3>
+
+        <p>Total Items: <strong id="totalItems">0</strong></p>
+        <p>Total Price: <strong>₹<span id="totalPrice">0</span></strong></p>
+
+        <div class="coupon-box">
+          <input
+            type="text"
+            id="coupon"
+            placeholder="Coupon code (SAVE10)"
+          />
+          <button onclick="applyCoupon()">Apply</button>
+        </div>
+
+        <button class="checkout-btn" onclick="checkout()">
+          Proceed to Checkout
+        </button>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- SCRIPTS -->
+  <script src="common.js"></script>
+  <script src="js/cart.js"></script>
+
+</body>
+</html>

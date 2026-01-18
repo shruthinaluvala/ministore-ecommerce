@@ -1,0 +1,11 @@
+<svg width="300" height="200" viewBox="0 0 300 200"
+     xmlns="http://www.w3.org/2000/svg">
+  <rect width="300" height="200" fill="#f4f6f8"/>
+  <ellipse cx="150" cy="100" rx="55" ry="75" fill="#2ecc71"/>
+  <line x1="150" y1="40" x2="150" y2="90"
+        stroke="#ffffff" stroke-width="4"/>
+  <text x="150" y="180" text-anchor="middle"
+        fill="#2c3e50" font-size="18" font-family="Arial">
+    Mouse
+  </text>
+</svg>

@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>MiniStore | Home</title>
+
+  <!-- ICONS -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+  />
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="logo">
+      <i class="fa-solid fa-cart-shopping"></i>
+      <span>MiniStore</span>
+    </div>
+
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="orders.html">Orders</a>
+      <a href="cart.html">
+        Cart <span class="cart-badge">0</span>
+      </a>
+   
+    </div>
+    <button onclick="toggleDark()">🌙</button>
+
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Smart Shopping Made Simple</h1>
+      <p>Shop electronics & accessories at best prices</p>
+      <button onclick="document.getElementById('products').scrollIntoView({behavior:'smooth'})">
+        Shop Now
+      </button>
+    </div>
+  </section>
+
+  <!-- PRODUCTS -->
+  <section class="products" id="products">
+    <h2>Products</h2>
+
+    <!-- FILTER CONTROLS -->
+    <div class="filters">
+      <input
+        type="text"
+        placeholder="Search products..."
+        onkeyup="searchProducts(this.value)"
+      />
+
+      <select onchange="filterCategory(this.value)">
+        <option value="All">All Categories</option>
+        <option value="Electronics">Electronics</option>
+        <option value="Accessories">Accessories</option>
+      </select>
+
+      <button onclick="sortProducts()">Sort ₹ ↑</button>
+    </div>
+    <input
+     type="range"
+     min="0"
+     max="60000"
+     step="500"
+     id="priceRange"
+     oninput="filterByPrice(this.value)"
+   />
+    <span id="priceValue">₹60000</span>
+
+    <!-- DYNAMIC PRODUCT GRID -->
+    <div class="product-grid" id="productGrid">
+      <!-- Products will be rendered by JS -->
+    </div>
+  </section>
+
+  <!-- SCRIPTS (VERY IMPORTANT: AT BOTTOM) -->
+  <!-- COMMON (storage, cart count, helpers) -->
+<script src="common.js"></script>
+
+<!-- PRODUCTS LOGIC -->
+<script src="js/products.js"></script>
+
+</body>
+</html>

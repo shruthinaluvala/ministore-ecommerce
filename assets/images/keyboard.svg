@@ -1,0 +1,21 @@
+<svg width="300" height="200" viewBox="0 0 300 200"
+     xmlns="http://www.w3.org/2000/svg">
+  <rect width="300" height="200" fill="#f4f6f8"/>
+  <rect x="30" y="70" width="240" height="60" rx="6" fill="#9b59b6"/>
+  
+  <!-- Keys -->
+  <g fill="#ecf0f1">
+    <rect x="40" y="80" width="20" height="20"/>
+    <rect x="65" y="80" width="20" height="20"/>
+    <rect x="90" y="80" width="20" height="20"/>
+    <rect x="115" y="80" width="20" height="20"/>
+    <rect x="140" y="80" width="20" height="20"/>
+    <rect x="165" y="80" width="20" height="20"/>
+    <rect x="190" y="80" width="20" height="20"/>
+  </g>
+
+  <text x="150" y="155" text-anchor="middle"
+        fill="#2c3e50" font-size="18" font-family="Arial">
+    Keyboard
+  </text>
+</svg>

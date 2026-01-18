@@ -1,0 +1,11 @@
+<svg width="300" height="200" viewBox="0 0 300 200"
+     xmlns="http://www.w3.org/2000/svg">
+  <rect width="300" height="200" fill="#f4f6f8"/>
+  <rect x="40" y="40" width="220" height="120" rx="6" fill="#2c3e50"/>
+  <rect x="50" y="50" width="200" height="90" fill="#3498db"/>
+  <rect x="20" y="165" width="260" height="10" rx="5" fill="#7f8c8d"/>
+  <text x="150" y="105" text-anchor="middle"
+        fill="white" font-size="20" font-family="Arial">
+    Laptop
+  </text>
+</svg>
